@@ -1,1 +1,1 @@
-Welcome to the Honda-Sonic-tuning-maps wiki!
+A page dedicated to document mods tested on Honda Sonic. Some of them are model specific but some are generally applicable to other vehicles as well.
