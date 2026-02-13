@@ -15,7 +15,7 @@ It was modified with:
 1. overbored cylinder to 67 mm in diameter (while stock is 58 mm)
 1. Aluminium swing arm that's a bit longer than a factory one
 1. raised front suspension to match longer swing arm and raise motorbike a little bit
-1. API tech CDI unit - programmable spark ignition controller
+1. [API tech CDI unit - programmable spark ignition controller](https://github.com/bigb123/Honda-Sonic-mods/wiki/Ignition-tuning)
 1. [PWK carburetor and custom intake](https://github.com/bigb123/Honda-Sonic-mods/wiki/PWK-carburetor-installation-&-custom-intake)
 1. larger exhaust pipe for better exhaust flow
 
