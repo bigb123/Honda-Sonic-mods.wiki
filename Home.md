@@ -1,6 +1,6 @@
 A page dedicated to document mods tested on Honda Sonic. Some of them are model specific but some are generally applicable to other vehicles as well.
 
-# What is this even about?
+# Honda Sonic modifications
 
 Honda Sonic was a popular model in South East Asia back in early 2000s. These days (as of 2026) is a popular platform for modifications as the aftermarket support is vast and cheap. A model below is from a year 2004.
 
