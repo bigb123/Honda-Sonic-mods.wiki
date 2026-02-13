@@ -6,7 +6,7 @@ API Tech offers programmable CDI for Honda Sonic that allows to adjust ignition 
 # CDI unit
 
 >[!CAUTION]
->When bike is on but engine isn't running the CDI unit will overheat! 🔥 
+>When bike is **on** but the engine isn't running the CDI unit will overheat! 🔥 
 
 ![20260213_180505](https://github.com/user-attachments/assets/5abac2e6-2f01-4fcf-9107-c8c567b726d4)
 ![20260213_180513](https://github.com/user-attachments/assets/4b68d59f-4378-45b3-aaf7-d30d0f82731e)
