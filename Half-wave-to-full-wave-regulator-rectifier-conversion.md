@@ -11,3 +11,5 @@ Modern vehicles uses 3 phase charging system but our solution will have just 1 p
 1. Stator modification.
 1. Wiring harness update.
 1. Usage of Yamaha NMAX regulator/rectifier instead of factory one.
+
+_TODO: add next steps_
