@@ -11,7 +11,7 @@ It was modified with:
 1. custom LED headlinght
 1. taillight from Honda Nova Tena (not visible on the picture)
 1. larger radiator
-1. half wave to full wave regulator/rectifier conversion
+1. [half wave to full wave regulator/rectifier conversion](https://github.com/bigb123/Honda-Sonic-mods/wiki/Half-wave-to-full-wave-regulator-rectifier-conversion)
 1. overbored cylinder to 67 mm in diameter (while stock is 58 mm)
 1. Aluminium swing arm that's a bit longer than a factory one
 1. raised front suspension to match longer swing arm and raise motorbike a little bit
