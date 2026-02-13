@@ -6,7 +6,7 @@ Honda Sonic was a popular model in South East Asia back in early 2000s. These da
 
 ![20260207_180707](https://github.com/user-attachments/assets/7d317911-92a5-4595-8b81-27606b65846d)
 
-It was modified with:
+## It was modified with
 
 1. custom LED headlinght
 1. taillight from Honda Nova Tena (not visible on the picture)
