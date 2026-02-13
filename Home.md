@@ -19,4 +19,6 @@ Honda Sonic was a popular model in South East Asia back in early 2000s. These da
 1. [PWK carburetor and custom intake](https://github.com/bigb123/Honda-Sonic-mods/wiki/PWK-carburetor-installation-&-custom-intake)
 1. larger exhaust pipe for better exhaust flow
 
+# A future of bike platforms
+
 Currently, Honda Sonic is being taken over by newer models. Honda Wave is a popular choice for modifications and tuning thanks to affordability, simplicity, robustness and availability. Later models of Honda Wave are offered with fuel injection technology that replaces carburetor which opens up new tuning possibilities.
