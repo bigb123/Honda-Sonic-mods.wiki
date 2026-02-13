@@ -28,7 +28,7 @@ Tuner USB type A cable is required to connect to CDI and read/upload maps.
 
 A screenshot of the API's CDI tuner program with ignition curve is presented below.
 
-<img width="950" height="558" alt="api tech tuner Sonic" src="https://github.com/user-attachments/assets/7c3519f1-5c5c-4e50-b579-577157f0024f" />
+<img width="950" alt="api tech tuner Sonic" src="https://github.com/user-attachments/assets/7c3519f1-5c5c-4e50-b579-577157f0024f" />
 
 Program is available on [API tech download website](https://apitechth.com/download-program/). Grab a package named similar to _OLD CDI and NEW CDi_. Use **CDI_V1.1.exe** program. It runs on Windows (tested on Windows 10).
 
