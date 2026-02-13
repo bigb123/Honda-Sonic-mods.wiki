@@ -16,8 +16,7 @@ It was modified with:
 1. Aluminium swing arm that's a bit longer than a factory one
 1. raised front suspension to match longer swing arm and raise motorbike a little bit
 1. API tech CDI unit - programmable spark ignition controller
-1. velocity stack intake
-1. PWK carburetor
+1. [PWK carburetor and custom intake](https://github.com/bigb123/Honda-Sonic-mods/wiki/PWK-carburetor-installation-&-custom-intake)
 1. larger exhaust pipe for better exhaust flow
 
 Currently, Honda Sonic is being taken over by newer models. Honda Wave is a popular choice for modifications and tuning thanks to affordability, simplicity, robustness and availability. Later models of Honda Wave are offered with fuel injection technology that replaces carburetor which opens up new tuning possibilities.
